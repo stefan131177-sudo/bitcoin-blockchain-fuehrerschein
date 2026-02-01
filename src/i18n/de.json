@@ -1,0 +1,27 @@
+{
+    "app.title": "Bitcoin & Blockchain Führerschein",
+    "nav.home": "Start",
+    "nav.course": "Kurs",
+    "nav.progress": "Fortschritt",
+    "nav.certificate": "Zertifikat",
+    "cta.start": "Jetzt starten",
+    "cta.telegram": "Telegram-Kanal beitreten",
+    "course.overview.title": "Kursübersicht",
+    "course.lesson": "Lesson",
+    "status.locked": "Gesperrt",
+    "status.open": "Offen",
+    "status.completed": "Abgeschlossen",
+    "quiz.title": "Quiz",
+    "quiz.continue": "Weiter",
+    "quiz.retry": "Wiederholen",
+    "result.passed": "Bestanden",
+    "result.notPassed": "Nicht bestanden",
+    "progress.title": "Dein Fortschritt",
+    "name.title": "Name für Zertifikat",
+    "name.first": "Vorname",
+    "name.last": "Nachname",
+    "certificate.title": "Zertifikat",
+    "certificate.download": "PDF herunterladen",
+    "errors.required": "Bitte fülle alle Felder aus."
+  }
+  

@@ -1,0 +1,27 @@
+{
+    "app.title": "Bitcoin & Blockchain License",
+    "nav.home": "Home",
+    "nav.course": "Course",
+    "nav.progress": "Progress",
+    "nav.certificate": "Certificate",
+    "cta.start": "Start now",
+    "cta.telegram": "Join our Telegram",
+    "course.overview.title": "Course Overview",
+    "course.lesson": "Lesson",
+    "status.locked": "Locked",
+    "status.open": "Open",
+    "status.completed": "Completed",
+    "quiz.title": "Quiz",
+    "quiz.continue": "Continue",
+    "quiz.retry": "Retry",
+    "result.passed": "Passed",
+    "result.notPassed": "Not passed",
+    "progress.title": "Your progress",
+    "name.title": "Name for certificate",
+    "name.first": "First name",
+    "name.last": "Last name",
+    "certificate.title": "Certificate",
+    "certificate.download": "Download PDF",
+    "errors.required": "Please fill in all fields."
+  }
+  
