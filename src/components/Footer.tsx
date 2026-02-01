@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useLang } from "@/i18n/useLang";
 
 export default function Footer() {
@@ -14,17 +13,6 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
           {/* Brand */}
           <div className="space-y-3">
-            {/* Optional Logo */}
-            {/* 
-            <Image
-              src="/brand/mcn-logo.png"
-              alt="MCN Logo"
-              width={48}
-              height={48}
-              className="opacity-90"
-            />
-            */}
-
             <div className="text-lg font-semibold tracking-tight">
               Bitcoin & Blockchain
               <span className="text-btc-orange"> Führerschein</span>
@@ -95,9 +83,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-btc-orange text-btc-black font-semibold hover:opacity-90 transition"
             >
-              {lang === "de"
-                ? "Telegram-Kanal beitreten"
-                : "Join our Telegram"}
+              {lang === "de" ? "Telegram-Kanal beitreten" : "Join our Telegram"}
             </a>
           </div>
         </div>
