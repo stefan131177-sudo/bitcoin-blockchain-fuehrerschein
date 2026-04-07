@@ -78,7 +78,7 @@ export default function Footer() {
             </p>
 
             <a
-              href="https://t.me/+QE5yDSLZSZ8xMjcy."
+              href="https://t.me/+QE5yDSLZSZ8xMjcy"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-btc-orange text-btc-black font-semibold hover:opacity-90 transition"
