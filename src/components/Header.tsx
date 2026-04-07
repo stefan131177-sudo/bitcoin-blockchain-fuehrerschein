@@ -4,7 +4,7 @@ import Link from "next/link";
 import { t } from "@/i18n/i18n";
 import { useLang } from "@/i18n/useLang";
 
-const TELEGRAM = "https://t.me/+QE5yDSLZSZ8xMjcytest";
+const TELEGRAM = "https://t.me/+QE5yDSLZSZ8xMjcy";
 
 export default function Header() {
   const { lang, setLang, ready } = useLang();
